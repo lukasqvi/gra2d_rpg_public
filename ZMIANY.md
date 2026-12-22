@@ -1,8 +1,15 @@
+# Wersja 0.3.1 (22.12.2026)
+
+Gra jest taka sama jak w 0.3, zmieniło się tylko pakowanie: wersję 0.3 potrafił zablokować Windows Defender.
+
+- Gra to teraz folder `Gra2D_RPG`: rozpakuj go w całości i uruchom w nim `Gra2D_RPG.exe`.
+- Masz zapis z 0.3? Przenieś folder `zapis` obok nowego `Gra2D_RPG.exe`.
+
 # Wersja 0.3 (22.12.2026)
 
 Pierwsza wersja testowa dla recenzentów.
 
-**Jak zagrać:** pobierz `Gra2D_RPG_v0.3.zip` (link w README), rozpakuj, uruchom `Gra2D_RPG.exe`. Przy oknie „System Windows ochronił ten komputer”: „Więcej informacji” → „Uruchom mimo to”. Szczegóły i lista rzeczy do sprawdzenia: README.
+**Jak zagrać:** instrukcja w README (pobieraj wersję 0.3.1). Przy oknie „System Windows ochronił ten komputer”: „Więcej informacji” → „Uruchom mimo to”. Szczegóły i lista rzeczy do sprawdzenia: README.
 
 **Co nowego od 0.2:**
 - Misje w mieście z rozmowami (uprzejma/arogancka odpowiedź, złość NPC), lista misji i dziennik (B).
