@@ -1,0 +1,15 @@
+# Wersja 0.3 (22.12.2026)
+
+Pierwsza wersja testowa dla recenzentów.
+
+**Jak zagrać:** pobierz `Gra2D_RPG_v0.3.zip` (link w README), rozpakuj, uruchom `Gra2D_RPG.exe`. Przy oknie „System Windows ochronił ten komputer”: „Więcej informacji” → „Uruchom mimo to”. Szczegóły i lista rzeczy do sprawdzenia: README.
+
+**Co nowego od 0.2:**
+- Misje w mieście z rozmowami (uprzejma/arogancka odpowiedź, złość NPC), lista misji i dziennik (B).
+- Muzyka w mieście, suwak głośności, ekran „Twórcy”.
+- Sklepy: kupno i sprzedaż prawym przyciskiem, Shift = ×10; Kowal, warzenie u Alchemiczki.
+- Powiadomienia w prawym dolnym rogu, łup na ziemi przy pełnym plecaku, własne kursory.
+- Porównanie przedmiotów (+/−), źródła statystyk w oknie postaci, nowy wygląd flakonów, czytelne czcionki.
+- Granice wszystkich map, tabliczki przy przejściach, wyraźny dom gracza.
+- Walka: w mieście nie da się bić potworów, regeneracja potworów, celniejsi łucznicy, boss okolicy zawsze na mapie.
+- NPC z wyglądem zgodnym z płcią, nowe imiona i zawody.

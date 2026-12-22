@@ -3,9 +3,11 @@
 RPG akcji 2D w stylu Metin2: miasto, 11 krain, potwory i bossowie, przedmioty z jakością i ulepszaniem, umiejętności, zioła i warzenie, misje.
 
 ## Jak zagrać (Windows)
-1. Wejdź w zakładkę **Releases** (po prawej stronie) i pobierz plik `.zip` najnowszej wersji.
+1. Pobierz grę: **[Gra2D_RPG_v0.3.zip](https://github.com/lukasqvi/gra2d_rpg_public/raw/main/wydania/Gra2D_RPG_v0.3.zip)** (ok. 17 MB).
 2. Rozpakuj go w dowolnym folderze (np. na pulpicie).
 3. Uruchom `Gra2D_RPG.exe`.
+
+Co nowego w tej wersji: [ZMIANY.md](ZMIANY.md).
 
 Windows może pokazać okno **„System Windows ochronił ten komputer”** – gra nie ma płatnego podpisu cyfrowego. Kliknij **„Więcej informacji”** → **„Uruchom mimo to”**. Niektóre antywirusy też potrafią się przyczepić do gier napisanych w Pythonie.
 
