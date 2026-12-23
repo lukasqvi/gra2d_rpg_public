@@ -1,3 +1,20 @@
+# Wersja 0.4 (23.12.2026)
+
+**Nowości**
+- Samouczek: 10 krótkich misji od Burmistrza, z nagrodami w sprzęcie. Można go pominąć.
+- Bramy: kolejne mapy otwierasz, wykonując zadania strażników.
+- Tablica ogłoszeń przed karczmą: powtarzalne zlecenia na potwory, nagrody u Karczmarza.
+- Zwój powrotu do miasta u Alchemiczki.
+
+**Poprawki**
+- Przejścia między mapami działają na całej szerokości drogi.
+- Rozmowa z postacią zatrzymuje grę.
+- Bezpieczniejszy zapis: gra trzyma kopię zapasową i sama ją wczytuje, gdy plik się uszkodzi.
+
+**Ważne**
+- Zapis z 0.3.1 działa w 0.4: przenieś folder `zapis` obok nowego `Gra2D_RPG.exe`. Mapy będą otwarte do poziomu Twojej postaci.
+- Nie wracaj potem do starszej wersji z tym samym zapisem, bo może go nadpisać.
+
 # Wersja 0.3.1 (22.12.2026)
 
 Gra jest taka sama jak w 0.3, zmieniło się tylko pakowanie: wersję 0.3 potrafił zablokować Windows Defender.
@@ -9,7 +26,7 @@ Gra jest taka sama jak w 0.3, zmieniło się tylko pakowanie: wersję 0.3 potraf
 
 Pierwsza wersja testowa dla recenzentów.
 
-**Jak zagrać:** instrukcja w README (pobieraj wersję 0.3.1). Przy oknie „System Windows ochronił ten komputer”: „Więcej informacji” → „Uruchom mimo to”. Szczegóły i lista rzeczy do sprawdzenia: README.
+**Jak zagrać:** instrukcja w README (pobieraj najnowszą wersję). Przy oknie „System Windows ochronił ten komputer”: „Więcej informacji” → „Uruchom mimo to”. Szczegóły i lista rzeczy do sprawdzenia: README.
 
 **Co nowego od 0.2:**
 - Misje w mieście z rozmowami (uprzejma/arogancka odpowiedź, złość NPC), lista misji i dziennik (B).
