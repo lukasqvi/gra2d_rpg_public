@@ -1,3 +1,28 @@
+# Wersja 0.5 (29.12.2026)
+
+**Największa zmiana: gra ma historię**
+- Ponad 40 nowych misji: główny wątek w dziewięciu krainach i misje poboczne.
+- Wybory, po których ludzie mówią co innego, zmieniają miejsce albo znikają na zawsze.
+- Portrety najważniejszych postaci i nowe teksty w całej grze.
+
+**Nowy świat**
+- Wszystkie mapy przebudowane i narysowane od nowa: domy, mury, mosty, brzegi i wnętrza.
+- Nowe potwory, ruch na mapach, dźwięki i muzyka w kolejnych krainach.
+- Upał, chłód, żar i mróz w czterech krainach oraz sposoby na ich przetrwanie.
+
+**Walka**
+- Odskok (Ctrl), samo celowanie, nowe animacje ciosów i potworów.
+- Potwory omijają przeszkody, a zwykłe grupki są groźniejsze niż w 0.4. Miej przy sobie mikstury.
+
+**Prościej**
+- Ulepszanie do +5 zamiast +10, bez losowych bonusów.
+- Bramę do nowej krainy otwierają 3 zlecenia i boss (było 5 zleceń i trzy razy boss).
+
+**Masz zapis z 0.4?**
+- Przenieś folder `zapis` obok nowego `Gra2D_RPG.exe`. Nic nie zginie, ale liczby sprzętu i potworów są inne, a plusy przeliczą się na połowę (+7 to teraz +4).
+- Gra sama odłoży kopię starego zapisu: `zapis_1.wersja-2.json`.
+- Do historii najlepiej zacząć nową grę.
+
 # Wersja 0.4 (23.12.2026)
 
 **Nowości**
