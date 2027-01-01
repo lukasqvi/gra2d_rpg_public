@@ -7,12 +7,12 @@ Przed laty dziewięcioro ludzi pilnowało drzwi, których nikt nie powinien otwi
 - **Rozmowy, które coś znaczą:** ludzie mają charaktery, pamiętają, jak ich traktujesz, a niektórych wyborów nie da się cofnąć.
 - **11 ręcznie układanych map:** od miasta i farmy przez bagna, pustynię i góry po Zaświaty. Na każdej są miejsca, których mapa nie pokazuje.
 - **Walka, w której trzeba się ruszać:** odskoki, umiejętności i 10 bossów z zapowiadanymi atakami.
-- **Prosty sprzęt:** pięć jakości, ulepszanie do +5, bez losowych bonusów. Do tego zioła, warzenie i zlecenia dla chętnych.
+- **Prosty sprzęt:** pięć jakości, które podnosisz u Kowala, bez losowych bonusów. Do tego zioła, warzenie i zlecenia dla chętnych.
 
-Gra powstaje. Wersja 0.5 prowadzi główną historię przez dziewięć krain, a jej finał pojawi się później.
+Gra powstaje. Wersja 0.5.1 prowadzi główną historię przez dziewięć krain, a jej finał pojawi się później.
 
 ## Jak zagrać (Windows)
-1. Pobierz grę: **[Gra2D_RPG_v0.5.zip](https://github.com/lukasqvi/gra2d_rpg_public/raw/main/wydania/Gra2D_RPG_v0.5.zip)** (ok. 24 MB).
+1. Pobierz grę: **[Gra2D_RPG_v0.5.1.zip](https://github.com/lukasqvi/gra2d_rpg_public/raw/main/wydania/Gra2D_RPG_v0.5.1.zip)** (ok. 24 MB). Poprzednia wersja: [Gra2D_RPG_v0.5.zip](https://github.com/lukasqvi/gra2d_rpg_public/raw/main/wydania/Gra2D_RPG_v0.5.zip).
 2. Kliknij pobrany plik prawym przyciskiem → **„Wyodrębnij wszystkie”**. Nie przeciągaj plików z okna zipa, bo Windows może skopiować je niekompletnie.
 3. Otwórz folder `Gra2D_RPG` i uruchom `Gra2D_RPG.exe`. Folder `_internal` musi zostać obok niego.
 
@@ -22,16 +22,17 @@ Komunikat **„Failed to load Python DLL”** oznacza, że brakuje plików w `_i
 
 Windows może pokazać okno **„System Windows ochronił ten komputer”** – gra nie ma płatnego podpisu cyfrowego. Kliknij **„Więcej informacji”** → **„Uruchom mimo to”**. Jeśli antywirus zgłosi wirusa albo zablokuje pobieranie, nie wyłączaj ochrony, tylko daj znać osobie, od której masz link.
 
-Zapis gry jest w folderze `zapis` obok `Gra2D_RPG.exe`. Masz już zapis ze starszej wersji? Przenieś ten folder obok nowego `Gra2D_RPG.exe`. Przy pierwszym uruchomieniu gra odłoży w nim kopię starego zapisu, np. `zapis_1.wersja-2.json`. Nowego zapisu starsza wersja nie otworzy; do niej wracaj tylko z tą kopią, pod nazwą `zapis_1.json`. Sterowanie: menu ESC → „Sterowanie”.
+Zapis gry jest w folderze `zapis` obok `Gra2D_RPG.exe`. Masz już zapis ze starszej wersji? Przenieś ten folder obok nowego `Gra2D_RPG.exe`. Przy pierwszym uruchomieniu gra odłoży w nim kopię starego zapisu, np. `zapis_1.wersja-4.json`. Nowego zapisu starsza wersja nie otworzy; do niej wracaj tylko z tą kopią, pod nazwą `zapis_1.json`. Sterowanie: menu ESC → „Sterowanie”.
 
-## Na co zwrócić uwagę (wersja 0.5)
-1. Czy historia wciąga i czy zawsze wiadomo, dokąd iść?
-2. Czy samouczek nie jest za długi?
-3. Walka: za łatwo, w sam raz czy za trudno? Podaj mapę, poziom i sprzęt.
-4. Bossowie: ile trwała walka i ile poszło mikstur?
-5. Czy gdzieś da się utknąć albo coś wygląda źle?
-6. Przycięcia: gdzie i na jakim komputerze?
-7. Co było najlepsze, a co najbardziej przeszkadzało?
+## Na co zwrócić uwagę (wersja 0.5.1)
+1. Jaki poziom trudności wybierasz i czy pasuje? Podaj mapę, poziom postaci i sprzęt.
+2. Sprzęt: czy wiadomo, kiedy kupić nowy, a kiedy iść do Kowala?
+3. Złoto: brakuje go, jest w sam raz czy za dużo?
+4. Umiejętności i mikstury: których używasz, a których wcale?
+5. Bossowie: ile trwała walka i ile poszło mikstur?
+6. Czy historia wciąga i czy zawsze wiadomo, dokąd iść?
+7. Czy po przeniesieniu zapisu z 0.5 wszystko jest na miejscu?
+8. Czy gdzieś da się utknąć, coś się przycina albo wygląda źle?
 
 Gdy gra się wywali, dołącz plik `log.txt` z folderu `zapis`.
 

@@ -1,3 +1,18 @@
+# Wersja 0.5.1 (30.12.2026)
+
+**Ta sama historia, prostsze zasady**
+- Trzy poziomy trudności: Historia, Normalny i Wyzwanie. Zmienisz je w każdej chwili w menu ESC → Ustawienia.
+- Sprzęt ma tylko jakość, bez plusów. Kowal podnosi ją za złoto i zawsze mu się udaje; dwa najwyższe stopnie wymagają też Odłamków jakości od bossów i strażników.
+- Potwory dają złoto zamiast przedmiotów, a sprzęt kupujesz u handlarzy. Otwarcie drogi do nowej krainy dodaje im towar.
+- Pierwsze zwycięstwo nad bossem mapy daje Wzmocniony przedmiot i Odłamek.
+- Cztery umiejętności z poziomami do 25, bez umiejętności pasywnych.
+- Mikstury w dwóch stopniach: Zwykłe kupisz, Mocne uwarzysz. Każda kraina ma jedno zioło.
+- Więcej doświadczenia za misje głównej historii.
+
+**Masz zapis z 0.5?**
+- Przenieś folder `zapis` obok nowego `Gra2D_RPG.exe`. Plusy zamienią się na jakość, ulepszacze i wycofane dopalacze na złoto, a punkty z umiejętności pasywnych wrócą.
+- Gra sama odłoży kopię starego zapisu: `zapis_1.wersja-4.json`.
+
 # Wersja 0.5 (29.12.2026)
 
 **Największa zmiana: gra ma historię**
